@@ -1,6 +1,6 @@
-/* Onde Dói DR — estilo comum (padrão INEMA: grafite, amarelo #FACC15, Sora nos títulos, Inter no corpo). */
+/* Onde Dói DR — estilo comum (padrão ARCKHÉ AI: grafite, amarelo #6C67BD, Sora nos títulos, Inter no corpo). */
 :root{--fundo:#0c0c10;--cartao:#17171d;--cartao2:#1e1e26;--linha:#2a2a33;--texto:#f4f4f5;--suave:#a1a1aa;
-  --amarelo:#FACC15;--tinta-amarelo:#1a1206;--vermelho:#ef4444;--vermelho-txt:#fca5a5;--verde:#22c55e;--verde-txt:#86efac}
+  --amarelo:#6C67BD;--tinta-amarelo:#0a0a14;--vermelho:#ef4444;--vermelho-txt:#fca5a5;--verde:#22c55e;--verde-txt:#86efac}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--fundo);color:var(--texto);font:17px/1.5 Inter,system-ui,sans-serif;padding:20px 16px 56px}
 main{max-width:760px;margin:0 auto}

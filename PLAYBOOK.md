@@ -45,7 +45,7 @@ leva ao **kit**: a versão completa e testada, que é este repositório.
 Objetivo: reaproveitar os movimentos e os desenhos do Onde Dói. 🧠 você
 
 ```bash
-git clone https://github.com/inematds/onde-doi
+git clone https://github.com/linnoff88-dev/onde-doi
 mkdir -p meu-dr/app meu-dr/tests
 cp onde-doi/app/catalogo.js onde-doi/app/motor.js meu-dr/app/
 cd meu-dr
@@ -265,7 +265,7 @@ Depois de cada uma das três partes, `node --test` tem de passar inteiro antes d
 Conferência no kit pronto (este repositório):
 
 ```bash
-cd .. && git clone https://github.com/inematds/onde-doi-dr && cd onde-doi-dr   # fora da sua pasta meu-dr
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-onde-doi-dr && cd onde-doi-dr   # fora da sua pasta meu-dr
 node --test tests/teste.js                          # → ℹ pass 18, ℹ fail 0
 npm i -D playwright && npx playwright install chromium   # uma vez, para o teste no navegador
 node tests/navegador.mjs                            # → "tudo certo"
@@ -304,6 +304,6 @@ As linhas 2 e 3 valem para o kit completo; a versão pequena ignora relatório d
 
 ## Próximos passos
 
-- Movimento novo: acrescente no [onde-doi](https://github.com/inematds/onde-doi), com a fonte, e copie
+- Movimento novo: acrescente no [onde-doi](https://github.com/linnoff88-dev/onde-doi), com a fonte, e copie
   `catalogo.js` e `motor.js` de novo.
 - Versão 2 (ajuste automático dentro de regras do profissional, alerta em tempo real): veja o [ROADMAP.md](ROADMAP.md).

@@ -42,7 +42,7 @@ En los pasos 1 a 6 crearás una versión pequeña y funcional en una carpeta pro
 El objetivo es reutilizar los movimientos y los dibujos de Onde Dói. 🧠 Tú
 
 ```bash
-git clone https://github.com/inematds/onde-doi
+git clone https://github.com/linnoff88-dev/onde-doi
 mkdir -p meu-dr/app meu-dr/tests
 cp onde-doi/app/catalogo.js onde-doi/app/motor.js meu-dr/app/
 cd meu-dr
@@ -259,7 +259,7 @@ Después de cada una de las tres partes, todas las pruebas de `node --test` debe
 Para comprobar el kit completo de este repositorio, ejecuta estos comandos.
 
 ```bash
-cd .. && git clone https://github.com/inematds/onde-doi-dr && cd onde-doi-dr   # fuera de tu carpeta meu-dr
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-onde-doi-dr && cd onde-doi-dr   # fuera de tu carpeta meu-dr
 node --test tests/teste.js                          # → ℹ pass 18, ℹ fail 0
 npm i -D playwright && npx playwright install chromium   # uma vez, para o teste no navegador
 node tests/navegador.mjs                            # → "tudo certo"
@@ -296,5 +296,5 @@ La segunda y la tercera fila de la tabla corresponden al kit completo. La versi�
 
 ## Próximos pasos
 
-- Para añadir un movimiento, incorpóralo a [onde-doi](https://github.com/inematds/onde-doi) con su fuente y vuelve a copiar `catalogo.js` y `motor.js`.
+- Para añadir un movimiento, incorpóralo a [onde-doi](https://github.com/linnoff88-dev/onde-doi) con su fuente y vuelve a copiar `catalogo.js` y `motor.js`.
 - Para la versión 2, que incluye ajustes automáticos según las reglas del profesional y alertas en tiempo real, consulta [ROADMAP.es.md](ROADMAP.es.md).

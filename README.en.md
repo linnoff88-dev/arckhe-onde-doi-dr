@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Onde Dói DR](guia/assets/banner-en.jpg)](https://inematds.github.io/onde-doi-dr/guia/en/)
+[![Onde Dói DR](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-onde-doi-dr/guia/en/)
 
 ## What it is
 
@@ -12,17 +12,17 @@ link or QR code. The patient sees an animated illustration of each exercise, che
 pain on a scale of 0 to 10 each day. When the patient sends a report through WhatsApp, the clinician’s dashboard shows
 the numbers and flags any alerts. It runs in the browser without an account or a server and does not provide diagnoses.
 
-- **Clinician dashboard:** https://inematds.github.io/onde-doi-dr/app/profissional/
-- **Patient screen** (opens from the plan link): https://inematds.github.io/onde-doi-dr/app/paciente/
-- **Guide:** https://inematds.github.io/onde-doi-dr/guia/en/
+- **Clinician dashboard:** https://linnoff88-dev.github.io/arckhe-onde-doi-dr/app/profissional/
+- **Patient screen** (opens from the plan link): https://linnoff88-dev.github.io/arckhe-onde-doi-dr/app/paciente/
+- **Guide:** https://linnoff88-dev.github.io/arckhe-onde-doi-dr/guia/en/
 - **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md) · **What’s next:** [ROADMAP.en.md](ROADMAP.en.md)
 - **Sources for each exercise and alert:** [FONTES.md](FONTES.md) (in Portuguese)
-- **Companion project for patients to use on their own:** [Onde Dói](https://github.com/inematds/onde-doi)
+- **Companion project for patients to use on their own:** [Onde Dói](https://github.com/linnoff88-dev/onde-doi)
 
 ## Ask your AI
 
 ```
-Read the repository at https://github.com/inematds/onde-doi-dr (the README.en.md, FONTES.md, ROADMAP.en.md, and the app folder).
+Read the repository at https://github.com/linnoff88-dev/arckhe-onde-doi-dr (the README.en.md, FONTES.md, ROADMAP.en.md, and the app folder).
 Explain in plain language how a doctor or physical therapist would use this with patients, what the system does,
 and what it does not do. Do not install or change anything until I say yes.
 ```
@@ -48,7 +48,7 @@ before providing guidance remotely.
 The commands and tests require Node.js 18 or later. The pages themselves only need a browser.
 
 ```bash
-git clone https://github.com/inematds/onde-doi-dr && cd onde-doi-dr
+git clone https://github.com/linnoff88-dev/arckhe-onde-doi-dr && cd onde-doi-dr
 python3 -m http.server 8000               # painel em http://localhost:8000/app/profissional/
 node --test tests/teste.js                # 18 testes do núcleo
 npm i -D playwright && npx playwright install chromium   # uma vez, para o teste no navegador
@@ -63,7 +63,7 @@ node kit/dr.js ler "<link do plano ou do relatório>"              # mostra o qu
 | `app/profissional/index.html` | Dashboard with a profile, new plans with links and QR codes, figures, alerts, patient details, and backup |
 | `app/paciente/index.html` | Consent, pain scale, warning signs, animated exercises, WhatsApp reporting, and calendar reminder |
 | `app/comum/elo.js` | Core logic for plans, daily logs, reports, alerts, and dashboard figures |
-| `app/comum/catalogo.js`, `motor.js` | Exercises and illustrations copied as-is from [onde-doi](https://github.com/inematds/onde-doi) (commit recorded in `ORIGEM-onde-doi.txt`) |
+| `app/comum/catalogo.js`, `motor.js` | Exercises and illustrations copied as-is from [onde-doi](https://github.com/linnoff88-dev/onde-doi) (commit recorded in `ORIGEM-onde-doi.txt`) |
 | `app/comum/qrcode.js` | QR code generator (qrcode-generator, MIT) |
 | `kit/dr.js` | Command-line interface |
 | `tests/teste.js`, `tests/navegador.mjs` | Tests |
@@ -97,7 +97,7 @@ and patient) and checks that HTML in a name is treated as text and that reports 
 ## The process from start to finish
 
 1. 🧠 Decide what to change (a new exercise, an alert rule, or a screen).
-2. 🤖 For a new exercise or body region, add it to [onde-doi](https://github.com/inematds/onde-doi) first and include its source. Then copy `catalogo.js` and `motor.js` to `app/comum/` and update `ORIGEM-onde-doi.txt`.
+2. 🤖 For a new exercise or body region, add it to [onde-doi](https://github.com/linnoff88-dev/onde-doi) first and include its source. Then copy `catalogo.js` and `motor.js` to `app/comum/` and update `ORIGEM-onde-doi.txt`.
 3. 🤖 For a change to an alert rule or dashboard figure, update `app/comum/elo.js` and the corresponding test in `tests/teste.js`.
 4. ⚙️ Run `node --test tests/teste.js` and `node tests/navegador.mjs`.
 5. 🧠 Open the dashboard using “View with sample patients” and review the screens.

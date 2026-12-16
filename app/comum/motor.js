@@ -73,7 +73,7 @@
   const bola = (p, r, cor, extra) => `<circle cx="${n1(p[0])}" cy="${n1(p[1])}" r="${r}" fill="${cor}" ${extra || ''}/>`;
 
   const PONTO_DOR = { pescoco: 'pescoco', ombro: 'ombro1', costas: 'meio', lombar: 'lombar', quadril: 'anca1', joelho: 'joelho1', tornozelo: 'pe1', punho: 'mao1' };
-  const COR = { corpo: '#f4f4f5', atras: '#8b8b96', cena: '#4a4a55', dor: '#ef4444', seta: '#facc15', destaque: '#2dd4bf', pele: '#f1c9a5', ajuda: '#2dd4bf' };
+  const COR = { corpo: '#f4f4f5', atras: '#8b8b96', cena: '#4a4a55', dor: '#ef4444', seta: '#6c67bd', destaque: '#2dd4bf', pele: '#f1c9a5', ajuda: '#2dd4bf' };
   const texto = (x, y, t, cor, tam) => `<text x="${x}" y="${y}" fill="${cor || '#d4d4d8'}" font-family="system-ui,sans-serif" font-size="${tam || 15}" text-anchor="middle">${t}</text>`;
 
   /* Mão: antebraço, palma e dedos separados, apontando de b (punho) para c. */
@@ -164,7 +164,7 @@
   /* SVG animado autônomo (abre em qualquer navegador, sem JavaScript). */
   function svgAnimado(mov, quadros = 48, segundos = 6, legenda = false) {
     let s = abre(mov.nome, legenda ? 34 : 0) + cena(mov);
-    if (legenda) s += texto(200, -10, mov.nome, '#facc15', 17) + texto(200, 322, mov.dose, '#f4f4f5', 13);
+    if (legenda) s += texto(200, -10, mov.nome, '#6c67bd', 17) + texto(200, 322, mov.dose, '#f4f4f5', 13);
     for (let i = 0; i < quadros; i++) {
       const a = i / quadros, b = (i + 1) / quadros;
       const tempos = i === 0 ? `values="inline;none" keyTimes="0;${b}"` : `values="none;inline;none" keyTimes="0;${a};${b}"`;

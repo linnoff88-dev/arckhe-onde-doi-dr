@@ -42,7 +42,7 @@ Steps 1 through 6 build a small, complete version in your own directory (4 files
 Reuse the movements and illustrations from Onde Dói. 🧠 You
 
 ```bash
-git clone https://github.com/inematds/onde-doi
+git clone https://github.com/linnoff88-dev/onde-doi
 mkdir -p meu-dr/app meu-dr/tests
 cp onde-doi/app/catalogo.js onde-doi/app/motor.js meu-dr/app/
 cd meu-dr
@@ -261,7 +261,7 @@ After each of the three parts, the entire `node --test` suite must pass before y
 Run these checks on the finished kit in this repository.
 
 ```bash
-cd .. && git clone https://github.com/inematds/onde-doi-dr && cd onde-doi-dr   # outside your meu-dr folder
+cd .. && git clone https://github.com/linnoff88-dev/arckhe-onde-doi-dr && cd onde-doi-dr   # outside your meu-dr folder
 node --test tests/teste.js                          # → ℹ pass 18, ℹ fail 0
 npm i -D playwright && npx playwright install chromium   # uma vez, para o teste no navegador
 node tests/navegador.mjs                            # → "tudo certo"
@@ -297,5 +297,5 @@ Rows 2 and 3 apply to the full kit. The small version silently ignores reports f
 
 ## Next steps
 
-- To add a movement, add it with its source in [onde-doi](https://github.com/inematds/onde-doi), then copy `catalogo.js` and `motor.js` again.
+- To add a movement, add it with its source in [onde-doi](https://github.com/linnoff88-dev/onde-doi), then copy `catalogo.js` and `motor.js` again.
 - For version 2, with automatic adjustments within clinician-defined rules and real-time alerts, see [ROADMAP.en.md](ROADMAP.en.md).

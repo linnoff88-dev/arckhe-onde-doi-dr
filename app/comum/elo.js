@@ -221,7 +221,7 @@
     const ini = plano.inicio.replace(/-/g, '') + 'T' + h + m + '00';
     const fimD = somaDias(plano.inicio, plano.dias - 1).replace(/-/g, '');
     const carimbo = agora.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//INEMA//Onde Doi DR//PT', 'BEGIN:VEVENT',
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ARCKHÉ AI//Onde Doi DR//PT', 'BEGIN:VEVENT',
       'UID:' + plano.id + '-v' + plano.versao + '@onde-doi-dr', 'DTSTAMP:' + carimbo, 'DTSTART:' + ini,
       'DURATION:PT15M', 'RRULE:FREQ=DAILY;UNTIL=' + fimD + 'T235959', 'SUMMARY:Movimentos do Onde Dói DR',
       'DESCRIPTION:Abra o app\\, faça os movimentos e registre a dor.', 'BEGIN:VALARM', 'TRIGGER:PT0M',

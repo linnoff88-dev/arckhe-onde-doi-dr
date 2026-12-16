@@ -5,10 +5,10 @@
  *                        [--inicio AAAA-MM-DD] [--dias 28] [--dor 7] [--subida 3] [--sem 3] [--ori "texto"]
  *                                                      gera o link do plano para o paciente
  *   node kit/dr.js ler <link ou código>               mostra o que há num link de plano ou de relatório
- * Endereço do app: variável ODR_APP (padrão https://inematds.github.io/onde-doi-dr/app/). */
+ * Endereço do app: variável ODR_APP (padrão https://linnoff88-dev.github.io/arckhe-onde-doi-dr/app/). */
 const E = require('../app/comum/elo.js');
 const C = require('../app/comum/catalogo.js');
-const APP = (process.env.ODR_APP || 'https://inematds.github.io/onde-doi-dr/app/').replace(/\/?$/, '/');
+const APP = (process.env.ODR_APP || 'https://linnoff88-dev.github.io/arckhe-onde-doi-dr/app/').replace(/\/?$/, '/');
 
 const [cmd, ...resto] = process.argv.slice(2);
 const opc = {};

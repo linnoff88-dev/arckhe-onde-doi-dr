@@ -1,8 +1,8 @@
 # Fontes
 
-Os movimentos, as doses sugeridas e os sinais de alerta são os mesmos do [Onde Dói](https://github.com/inematds/onde-doi),
+Os movimentos, as doses sugeridas e os sinais de alerta são os mesmos do [Onde Dói](https://github.com/linnoff88-dev/onde-doi),
 copiados sem mudança (commit em `app/comum/ORIGEM-onde-doi.txt`). A lista completa, com o link de cada folheto e
-o que ficou de fora e por quê, está no [FONTES.md do Onde Dói](https://github.com/inematds/onde-doi/blob/main/FONTES.md).
+o que ficou de fora e por quê, está no [FONTES.md do Onde Dói](https://github.com/linnoff88-dev/onde-doi/blob/main/FONTES.md).
 
 Resumo:
 
